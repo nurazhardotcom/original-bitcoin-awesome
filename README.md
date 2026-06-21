@@ -41,7 +41,6 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 
 - [bitcoin-sv/bitcoin-sv](https://github.com/bitcoin-sv/bitcoin-sv) — SV Node (C++). The reference node implementation. Latest release v1.2.2 (April 2026). v1.2.0 Chronicle activated the Original Transaction Digest Algorithm, restored all remaining Satoshi-era opcodes, and locked the protocol.
 - [bsv-blockchain/teranode](https://github.com/bsv-blockchain/teranode) — Next-gen Bitcoin node in Go. Modular, microservice architecture targeting 1M+ TPS. Active development 2026.
-- [bitcoin-sv/block-headers-client](https://github.com/bitcoin-sv/block-headers-client) — Block headers client for SPV verification as described in Section 8 of the whitepaper.
 - [bsv-blockchain/block-headers-service](https://github.com/bsv-blockchain/block-headers-service) — Headers-only peer with web API for Merkle root validation.
 - [bitcoin-sv/docker-sv](https://github.com/bitcoin-sv/docker-sv) — Docker images for SV Node.
 - [GorillaPool](https://gorillapool.io) — Mining pool and infrastructure provider. Runs bare-metal servers, contributed to Teranode implementation.
@@ -65,7 +64,7 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 - [bsv-blockchain/spv-wallet](https://github.com/bsv-blockchain/spv-wallet) — Non-custodial hosted wallet (Go). UTXOs, xPubs, Paymail. Latest release v1.1.2 (Feb 2026).
 - [bsv-blockchain/spv-wallet-js-client](https://github.com/bsv-blockchain/spv-wallet-js-client) — TypeScript client for SPV Wallet.
 - [bitcoin-sv/spv-wallet-go-client](https://github.com/bitcoin-sv/spv-wallet-go-client) — Go client for SPV Wallet.
-- [bitcoin-sv/wallet-toolbox](https://github.com/bitcoin-sv/wallet-toolbox) — BRC-100 conforming wallet components (TypeScript). Active 2026.
+- [bsv-blockchain/wallet-toolbox](https://github.com/bsv-blockchain/wallet-toolbox) — BRC-100 conforming wallet components (TypeScript). Active 2026.
 - [Calhooon/bsv-wallet-cli](https://github.com/Calhooon/bsv-wallet-cli) — Self-hosted BRC-100 wallet server and CLI in Rust. Non-custodial, wire-compatible with MetaNet Client. New 2026.
 - [bsv-blockchain/spv-wallet-admin-keygen](https://github.com/bsv-blockchain/spv-wallet-admin-keygen) — Tool for generating admin keys for SPV Wallet. Active 2026.
 - [Hodos-Browser/Hodos-Browser](https://github.com/Hodos-Browser/Hodos-Browser) — Web browser with native Bitcoin wallet (Rust/CEF). BRC-100 support. Active 2026.
@@ -76,11 +75,9 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 
 ## Smart Contracts
 
-- [sCrypt-Inc](https://github.com/sCrypt-Inc) — High-level language for writing smart contracts on original Bitcoin. sCrypt compiles to Bitcoin Script and runs on the blockchain natively.
-- [sCrypt-Inc/scryptlib](https://github.com/sCrypt-Inc/scryptlib) — JavaScript/TypeScript SDK for sCrypt smart contract integration.
-- [sCrypt-Inc/scrypt-ord](https://github.com/sCrypt-Inc/scrypt-ord) — sCrypt SDK for 1Sat Ordinals.
-- [sCrypt-Inc/inscribe](https://github.com/sCrypt-Inc/inscribe) — Inscription tool.
-- [valapm/bsv-merkletree](https://github.com/valapm/bsv-merkletree) — Merkle tree functions for Bitcoin Script (TypeScript + sCrypt).
+- [sCrypt-Inc](https://github.com/sCrypt-Inc) — High-level language for writing smart contracts on original Bitcoin. sCrypt compiles to Bitcoin Script and runs on the blockchain natively. Compiler active 2026.
+- [sCrypt-Inc/scrypt-ts-lib](https://github.com/sCrypt-Inc/scrypt-ts-lib) — TypeScript library for sCrypt smart contract development.
+- [sCrypt-Inc/scrypt-cli](https://github.com/sCrypt-Inc/scrypt-cli) — CLI tool for sCrypt project scaffolding and compilation.
 - [1Sat Ordinals](https://1satordinals.com) — Protocol for inscribing data onto individual satoshis. BRC-xxx standard for digital artifacts on original Bitcoin.
 - [1sat.market](https://1sat.market) — Marketplace for 1Sat Ordinals.
 
@@ -100,12 +97,8 @@ Overlay networks are application-specific networks built on top of the Bitcoin b
 ## Standards
 
 - [bitcoin-sv/BRCs](https://github.com/bitcoin-sv/BRCs) — Bitcoin Request for Comments. Interoperability standards for the original Bitcoin protocol (BRC-136 BASM, BRC-122 ARIA, BRC-113 MPT, and more). Active 2026.
-- [bitcoin-sv/merchantapi-reference](https://github.com/bitcoin-sv/merchantapi-reference) — Merchant API reference implementation (mAPI).
-- [rohenaz/MAP](https://github.com/rohenaz/MAP) — Message & Attachment Protocol for on-chain data.
-- [b-open-io/aip](https://github.com/b-open-io/aip) — Agent Interaction Protocol for AI agent communication on Bitcoin.
 - [Bitcoin Schema](https://bitcoinschema.org) — Schema framework for structured on-chain data.
 - [BitcoinSchema/bap](https://github.com/BitcoinSchema/bap) — Bitcoin Agreement Protocol for signed agreements on-chain.
-- [projectbabbage/WeSplit](https://github.com/projectbabbage/WeSplit) — Splitting transactions protocol for multi-party payments.
 
 ## Transaction Broadcasting
 
@@ -136,13 +129,9 @@ Overlay networks are application-specific networks built on top of the Bitcoin b
 - [b-open-io/1sat-skills](https://github.com/b-open-io/1sat-skills) — 1Sat Ordinals skills and tooling.
 - [b-open-io/bsv-skills](https://github.com/b-open-io/bsv-skills) — General BSV development skills and tooling.
 - [b-open-io/claude-plugins](https://github.com/b-open-io/claude-plugins) — AI plugins for Claude integrating Bitcoin tooling.
-- [HBGnostic/identity-client](https://github.com/HBGnostic/identity-client) — BRC-77 challenge-response authentication demo client.
 - [HBGnostic/brc100-encrypted-messaging](https://github.com/HBGnostic/brc100-encrypted-messaging) — Encrypted messaging demo using BRC-100 wallet methods (encrypt, decrypt, sign, verify).
-- [HBGnostic/birthday-countdown-with-identity](https://github.com/HBGnostic/birthday-countdown-with-identity) — Birthday countdown app with BRC-77 identity authentication.
 - [HBGnostic/BRC100-Visualization](https://github.com/HBGnostic/BRC100-Visualization) — BRC-100 token visualization tool.
-- [HBGnostic/merkle-proof-demo](https://github.com/HBGnostic/merkle-proof-demo) — Merkle proof demonstration for SPV verification.
 - [Traceport](https://traceport.io) — Business data attestation API on BSV. Verifiable on-chain receipts for real-world records.
-- [HBGnostic/SubstackGuide-BSV](https://github.com/HBGnostic/SubstackGuide-BSV) — Guide to BSV fundamentals and development.
 
 ## Applications
 
