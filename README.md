@@ -44,6 +44,11 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 - [bitcoin-sv/block-headers-client](https://github.com/bitcoin-sv/block-headers-client) — Block headers client for SPV verification as described in Section 8 of the whitepaper.
 - [bsv-blockchain/block-headers-service](https://github.com/bsv-blockchain/block-headers-service) — Headers-only peer with web API for Merkle root validation.
 - [bitcoin-sv/docker-sv](https://github.com/bitcoin-sv/docker-sv) — Docker images for SV Node.
+- [GorillaPool](https://gorillapool.io) — Mining pool and infrastructure provider. Runs bare-metal servers, contributed to Teranode implementation.
+- [JungleBus](https://junglebus.gorillapool.io) — Infrastructure service for transaction and block data streaming.
+- [Nodeless](https://nodeless.network) — Payment processing infrastructure for Bitcoin applications.
+- [HBGnostic/teranode-explorer](https://github.com/HBGnostic/teranode-explorer) — Real-time BSV Teranode mesh observability; live block, subtree, and operator gossip layer explorer. First live Teranode block explorer.
+- [HBGnostic/bsv-teranode-listener](https://github.com/HBGnostic/bsv-teranode-listener) — Reference implementation for listening to BSV Teranode's mainnet libp2p gossip layer.
 
 ## SDKs
 
@@ -53,6 +58,7 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 - [bsv-blockchain/py-sdk](https://github.com/bsv-blockchain/py-sdk) — Python SDK.
 - [Calhooon/bsv-rs](https://github.com/Calhooon/bsv-rs) — Rust SDK (~100K LOC, 2,578 tests, byte-for-byte compatible with TS/Go SDKs). New 2026.
 - [bsv-blockchain/simple](https://github.com/bsv-blockchain/simple) — High-level `@bsv/simple` library wrapping `@bsv/sdk` for rapid development.
+- [b-open-io/1sat-sdk](https://github.com/b-open-io/1sat-sdk) — SDK for 1Sat Ordinals integration.
 
 ## Wallets
 
@@ -63,6 +69,10 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 - [Calhooon/bsv-wallet-cli](https://github.com/Calhooon/bsv-wallet-cli) — Self-hosted BRC-100 wallet server and CLI in Rust. Non-custodial, wire-compatible with MetaNet Client. New 2026.
 - [bsv-blockchain/spv-wallet-admin-keygen](https://github.com/bsv-blockchain/spv-wallet-admin-keygen) — Tool for generating admin keys for SPV Wallet. Active 2026.
 - [Hodos-Browser/Hodos-Browser](https://github.com/Hodos-Browser/Hodos-Browser) — Web browser with native Bitcoin wallet (Rust/CEF). BRC-100 support. Active 2026.
+- [Yours Wallet](https://yours.org) — Bitcoin wallet and content monetization platform.
+- [TokenPass](https://www.tokenpass.app) — Token-based access and authentication wallet.
+- [MintFlow](https://mintflow.me) — Token creation and management platform.
+- [MNEE](https://mnee.io) — Fiat-backed stablecoin on Bitcoin.
 
 ## Smart Contracts
 
@@ -71,6 +81,8 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 - [sCrypt-Inc/scrypt-ord](https://github.com/sCrypt-Inc/scrypt-ord) — sCrypt SDK for 1Sat Ordinals.
 - [sCrypt-Inc/inscribe](https://github.com/sCrypt-Inc/inscribe) — Inscription tool.
 - [valapm/bsv-merkletree](https://github.com/valapm/bsv-merkletree) — Merkle tree functions for Bitcoin Script (TypeScript + sCrypt).
+- [1Sat Ordinals](https://1satordinals.com) — Protocol for inscribing data onto individual satoshis. BRC-xxx standard for digital artifacts on original Bitcoin.
+- [1sat.market](https://1sat.market) — Marketplace for 1Sat Ordinals.
 
 ## Overlay Networks
 
@@ -82,11 +94,18 @@ Overlay networks are application-specific networks built on top of the Bitcoin b
 - [bsv-blockchain/go-overlay-services](https://github.com/bsv-blockchain/go-overlay-services) — Overlay Services Engine in Go.
 - [bsv-blockchain/overlay-express-examples](https://github.com/bsv-blockchain/overlay-express-examples) — Ready-to-run overlay node examples. Active 2026.
 - [bsv-blockchain/apps-overlay-services](https://github.com/bsv-blockchain/apps-overlay-services) — Metanet App Catalog overlay implementation.
+- [shruggr/1sat-indexer](https://github.com/shruggr/1sat-indexer) — 1Sat Ordinals overlay indexer for tracking ordinal inscriptions.
+- [ORDFS](https://ordfs.network) — Overlay file system for decentralized storage on Bitcoin.
 
 ## Standards
 
 - [bitcoin-sv/BRCs](https://github.com/bitcoin-sv/BRCs) — Bitcoin Request for Comments. Interoperability standards for the original Bitcoin protocol (BRC-136 BASM, BRC-122 ARIA, BRC-113 MPT, and more). Active 2026.
 - [bitcoin-sv/merchantapi-reference](https://github.com/bitcoin-sv/merchantapi-reference) — Merchant API reference implementation (mAPI).
+- [rohenaz/MAP](https://github.com/rohenaz/MAP) — Message & Attachment Protocol for on-chain data.
+- [b-open-io/aip](https://github.com/b-open-io/aip) — Agent Interaction Protocol for AI agent communication on Bitcoin.
+- [Bitcoin Schema](https://bitcoinschema.org) — Schema framework for structured on-chain data.
+- [BitcoinSchema/bap](https://github.com/BitcoinSchema/bap) — Bitcoin Agreement Protocol for signed agreements on-chain.
+- [projectbabbage/WeSplit](https://github.com/projectbabbage/WeSplit) — Splitting transactions protocol for multi-party payments.
 
 ## Transaction Broadcasting
 
@@ -104,6 +123,35 @@ Overlay networks are application-specific networks built on top of the Bitcoin b
 - [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf) — The original 2008 whitepaper.
 
 ---
+
+## Developer Tools & Services
+
+- [BigBlocks](https://bigblocks.dev) — Block explorer for inspecting transactions and blocks.
+- [BitBench](https://bitbench.org) — Benchmarking tool for Bitcoin performance testing.
+- [BitPic](https://bitpic.net) — Profile picture service linked to Bitcoin keys.
+- [DropLit](https://droplit.dev) — Token distribution and airdrop platform.
+- [Jamify](https://jamify.xyz) — Token jammer for UTXO management.
+- [Sigma Identity](https://sigmaidentity.com) — Identity and certification on Bitcoin.
+- [ThemeToken](https://themetoken.dev) — Token-gated theming protocol.
+- [b-open-io/1sat-skills](https://github.com/b-open-io/1sat-skills) — 1Sat Ordinals skills and tooling.
+- [b-open-io/bsv-skills](https://github.com/b-open-io/bsv-skills) — General BSV development skills and tooling.
+- [b-open-io/claude-plugins](https://github.com/b-open-io/claude-plugins) — AI plugins for Claude integrating Bitcoin tooling.
+- [HBGnostic/identity-client](https://github.com/HBGnostic/identity-client) — BRC-77 challenge-response authentication demo client.
+- [HBGnostic/brc100-encrypted-messaging](https://github.com/HBGnostic/brc100-encrypted-messaging) — Encrypted messaging demo using BRC-100 wallet methods (encrypt, decrypt, sign, verify).
+- [HBGnostic/birthday-countdown-with-identity](https://github.com/HBGnostic/birthday-countdown-with-identity) — Birthday countdown app with BRC-77 identity authentication.
+- [HBGnostic/BRC100-Visualization](https://github.com/HBGnostic/BRC100-Visualization) — BRC-100 token visualization tool.
+- [HBGnostic/merkle-proof-demo](https://github.com/HBGnostic/merkle-proof-demo) — Merkle proof demonstration for SPV verification.
+- [Traceport](https://traceport.io) — Business data attestation API on BSV. Verifiable on-chain receipts for real-world records.
+- [HBGnostic/SubstackGuide-BSV](https://github.com/HBGnostic/SubstackGuide-BSV) — Guide to BSV fundamentals and development.
+
+## Applications
+
+Real-world applications built on the original Bitcoin protocol.
+
+- [Memo](https://memo.sv) — On-chain social network. Posts, likes, and follows stored permanently on Bitcoin. First decentralized social platform on BSV.
+- [BitChat](https://bitchatnitro.com) — Encrypted chat application on Bitcoin.
+- [Haste Arcade](https://hastearcade.com) — Instant payout gaming platform on Bitcoin.
+- [World of Alchema](https://alchema.world) — On-chain game with tokenized assets and crafting.
 
 ## Agent Infrastructure
 
