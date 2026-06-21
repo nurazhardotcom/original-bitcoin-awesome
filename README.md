@@ -92,6 +92,7 @@ Sub-satoshi and microtransaction channels enabling machine-to-machine payments o
 - [icellan/runar](https://github.com/icellan/runar) — Compiler: write smart contracts in TypeScript, Go, Rust, Solidity, or Move → Bitcoin Script with formal correctness guarantees. Six-phase compilation pipeline. BSV Association technical report (March 2026). Enables STARK validity proofs verified inside Bitcoin Script covenants (BSVM L2). Active 2026.
 - [icellan/runar-run](https://github.com/icellan/runar-run) — Interactive browser-based IDE for writing, compiling, and debugging Rúnar smart contracts. Active 2026.
 - [prof-faustus/bsv-poker](https://github.com/prof-faustus/bsv-poker) — Dealerless, non-custodial multiplayer poker on BSV. Full implementation: web + Windows desktop, real BSV node, bonded sub-sat channel. Reference for mental poker protocol on Bitcoin Script. Active 2026.
+- [prof-faustus/bsv-poker-web](https://github.com/prof-faustus/bsv-poker-web) — BSV Poker web version. Blazor WebAssembly, in-browser P2P. Reuses the desktop protocol via core submodule. Active 2026.
 - [1Sat Ordinals](https://1satordinals.com) — Protocol for inscribing data onto individual satoshis. BRC-xxx standard for digital artifacts on original Bitcoin.
 - [1sat.market](https://1sat.market) — Marketplace for 1Sat Ordinals.
 
@@ -163,6 +164,8 @@ Decentralized identity infrastructure built on BRC standards.
 - [p2ppsr/locksmith](https://github.com/p2ppsr/locksmith) — Hodlocker for time-locking BSV tokens for a number of blocks. Active 2026.
 - [p2ppsr/use.bsv.tools](https://github.com/p2ppsr/use.bsv.tools) — BSV developer tool registry and utilities. Active 2026.
 - [prof-faustus/cto-bsv](https://github.com/prof-faustus/cto-bsv) — TypeScript BSV development toolkit. Active 2026.
+- [prof-faustus/sdi143](https://github.com/prof-faustus/sdi143) — Replication package for JIS-2026-016: Compliance Theater in AI-Integrated Reporting (sdi143 v14.0.0). Python. Active 2026.
+- [prof-faustus/195-prx](https://github.com/prof-faustus/195-prx) — Conditional, falsifiable study of when surface-code distance-suppression collapses under common-mode noise. Theory + GPU simulation. Python. Active 2026.
 - [prof-faustus/revocable-nft-tee](https://github.com/prof-faustus/revocable-nft-tee) — Revocable TEE-sealed, forward-revocable encrypted NFT on BSV-native. Rust. Active 2026.
 - [prof-faustus/identity-attribution](https://github.com/prof-faustus/identity-attribution) — Sparse-Merkle registry + zero-knowledge identity proofs + federated BSV anchoring + Docker deployment. Rust. Active 2026.
 - [prof-faustus/idattr-onchain](https://github.com/prof-faustus/idattr-onchain) — Anchor identity-registry roots on BSV chain via BIP143/FORKID-signed transactions. Rust. Active 2026.
