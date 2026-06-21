@@ -51,6 +51,10 @@ For the independent audit, see MNP's report: *[The Original Bitcoin Protocol: Wh
 - [prof-faustus/memserve](https://github.com/prof-faustus/memserve) — In-memory, hash-sharded transaction lookup fabric over Teranode. Seen/Mined/Merkle-path/UTXO from memory; pay-per-use BSV payment channels; spend-depth pruning. Active 2026.
 - [prof-faustus/merkle-service](https://github.com/prof-faustus/merkle-service) — High-throughput Merkle proof delivery service for BSV. Interoperable with Teranode and Arcade. Active 2026.
 - [prof-faustus/mfspv](https://github.com/prof-faustus/mfspv) — Merkle-Forest SPV (MF-SPV): sender-held inclusion proofs for BSV/Teranode at 10^6-10^11 tx/s. Reference implementation, security audit, and publication-grade evaluation. Go. Active 2026.
+- [bsv-blockchain/go-p2p](https://github.com/bsv-blockchain/go-p2p) — Enterprise-ready P2P networking for BSV blockchain, built on libp2p with Kademlia DHT and GossipSub. 16 releases, v1.3.3. Active 2026.
+- [bsv-blockchain/teranode-operator](https://github.com/bsv-blockchain/teranode-operator) — Kubernetes operator for orchestrating Teranode BSV blockchain infrastructure. Active 2026.
+- [bsv-blockchain/teranode-quickstart](https://github.com/bsv-blockchain/teranode-quickstart) — Docker quickstart for running Teranode on mainnet, testnet, or regtest. Active 2026.
+- [lightwebinc/bsv-multicast](https://github.com/lightwebinc/bsv-multicast) — BSV layered multicast for 1B+ TPS scaling. IPv6 multicast fabric with deterministic sharding, NACK-based reliability. Apache-2.0. Active 2026.
 
 ## Payment Channels
 
@@ -69,6 +73,9 @@ Sub-satoshi and microtransaction channels enabling machine-to-machine payments o
 - [b-open-io/1sat-sdk](https://github.com/b-open-io/1sat-sdk) — SDK for 1Sat Ordinals integration.
 - [prof-faustus/bsv-universal-sdk](https://github.com/prof-faustus/bsv-universal-sdk) — Universal BSV game/contract engine. Secure-by-construction, dealerless, non-custodial. TypeScript. Active 2026.
 - [prof-faustus/nft-wallet-bsv](https://github.com/prof-faustus/nft-wallet-bsv) — Non-custodial BSV full-Script wallet with encrypted-NFT atomic swap (regtest). Go. Active 2026.
+- [bsv-blockchain/go-paymail](https://github.com/bsv-blockchain/go-paymail) — Full-stack Paymail toolkit for Go with client and server support. SRV records, DNSSEC, P2P payment. 43 releases. Active 2026.
+- [bsv-blockchain/go-wallet-toolbox](https://github.com/bsv-blockchain/go-wallet-toolbox) — BRC-100 wallet components in Go. SQLite/MySQL/Postgres via GORM, pluggable broadcast layer. 229 releases. Active 2026.
+- [bsv-blockchain/go-bsv-middleware](https://github.com/bsv-blockchain/go-bsv-middleware) — BSV server middlewares for BRC-103/104 mutual authentication and BRC-105 micropayments in Go. Active 2026.
 
 ## Wallets
 
@@ -83,6 +90,9 @@ Sub-satoshi and microtransaction channels enabling machine-to-machine payments o
 - [TokenPass](https://www.tokenpass.app) — Token-based access and authentication wallet.
 - [MintFlow](https://mintflow.me) — Token creation and management platform.
 - [MNEE](https://mnee.io) — Fiat-backed stablecoin on Bitcoin.
+- [bsv-blockchain/bsv-desktop](https://github.com/bsv-blockchain/bsv-desktop) — Cross-platform Electron desktop wallet. BSV Association reference BRC-100 wallet. 37 releases. Active 2026.
+- [bsv-blockchain/bsv-browser](https://github.com/bsv-blockchain/bsv-browser) — Mobile browser (iOS/Android) with built-in self-custodial BSV wallet. React Native, BRC-100, BLE peer-to-peer payments, Shamir backup. 10 languages. Active 2026.
+- [bsv-blockchain/spv-wallet-web-backend](https://github.com/bsv-blockchain/spv-wallet-web-backend) — Web wallet backend for custodial xpriv key storage, using non-custodial spv-wallet service. 72 releases. Active 2026.
 
 ## Smart Contracts
 
@@ -130,6 +140,7 @@ Decentralized identity infrastructure built on BRC standards.
 ## Transaction Broadcasting
 
 - [bitcoin-sv/arc](https://github.com/bitcoin-sv/arc) — Transaction broadcaster and callback service (Go). Active 2026.
+- [bsv-blockchain/arcade](https://github.com/bsv-blockchain/arcade) — Next-gen BSV transaction broadcaster for Teranode. P2P-first with Arc-compatible API, webhook/SSE notifications. 36 releases. Active 2026.
 
 ## Documentation
 
@@ -156,6 +167,7 @@ Decentralized identity infrastructure built on BRC standards.
 - [b-open-io/1sat-skills](https://github.com/b-open-io/1sat-skills) — 1Sat Ordinals skills and tooling.
 - [b-open-io/bsv-skills](https://github.com/b-open-io/bsv-skills) — General BSV development skills and tooling.
 - [b-open-io/claude-plugins](https://github.com/b-open-io/claude-plugins) — AI plugins for Claude integrating Bitcoin tooling.
+- [bsv-blockchain/create-bsv-app](https://github.com/bsv-blockchain/create-bsv-app) — CLI tool for bootstrapping BSV React applications. Active 2026.
 - [HBGnostic/brc100-encrypted-messaging](https://github.com/HBGnostic/brc100-encrypted-messaging) — Encrypted messaging demo using BRC-100 wallet methods (encrypt, decrypt, sign, verify).
 - [HBGnostic/BRC100-Visualization](https://github.com/HBGnostic/BRC100-Visualization) — BRC-100 token visualization tool.
 - [HBGnostic/wallet-toolbox](https://github.com/HBGnostic/wallet-toolbox) — Tools for building compliant BRC-100 wallets.
@@ -206,6 +218,7 @@ Projects that make Bitcoin a persistent memory, identity, and messaging layer fo
 - [HBGnostic/identity-client](https://github.com/HBGnostic/identity-client) — Challenge-response authentication demo using BRC-77 signed messages for agent identity verification.
 - [HBGnostic/personal-ai-substrate-template](https://github.com/HBGnostic/personal-ai-substrate-template) — Organizational substrate for AI tooling; four-phase playbook for structuring work so AI agents can operate across it.
 - [prof-faustus/anchorchain](https://github.com/prof-faustus/anchorchain) — Immutable referencing of AI memory states through BSV blockchain-indexed volumetric data linking, with file linking, selective disclosure, an AI credit system, and a hardened metering authority. Directly applicable to agent memory anchoring. Active 2026.
+- [bitcoin-sv/bsv-ai-agent](https://github.com/bitcoin-sv/bsv-ai-agent) — BSV Blockchain AI Agent platform using natural language for on-chain transactions. Next.js, LangChain. Active 2026.
 
 ---
 
