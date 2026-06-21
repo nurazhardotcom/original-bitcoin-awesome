@@ -114,6 +114,7 @@ Overlay networks are application-specific networks built on top of the Bitcoin b
 - [1Sat Ordinals Docs](https://docs.1satordinals.com) — 1Sat Ordinals protocol documentation.
 - [The Quotable Satoshi](https://satoshi.nakamotoinstitute.org/quotes/bitcoin-design/) — Satoshi Nakamoto's original writings on Bitcoin design.
 - [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf) — The original 2008 whitepaper.
+- [HBGnostic/SubstackGuide-BSV](https://github.com/HBGnostic/SubstackGuide-BSV) — Getting-started guide for writing about BSV and Bitcoin development.
 
 ---
 
@@ -131,6 +132,7 @@ Overlay networks are application-specific networks built on top of the Bitcoin b
 - [b-open-io/claude-plugins](https://github.com/b-open-io/claude-plugins) — AI plugins for Claude integrating Bitcoin tooling.
 - [HBGnostic/brc100-encrypted-messaging](https://github.com/HBGnostic/brc100-encrypted-messaging) — Encrypted messaging demo using BRC-100 wallet methods (encrypt, decrypt, sign, verify).
 - [HBGnostic/BRC100-Visualization](https://github.com/HBGnostic/BRC100-Visualization) — BRC-100 token visualization tool.
+- [HBGnostic/wallet-toolbox](https://github.com/HBGnostic/wallet-toolbox) — Tools for building compliant BRC-100 wallets.
 - [Traceport](https://traceport.io) — Business data attestation API on BSV. Verifiable on-chain receipts for real-world records.
 
 ## Applications
@@ -149,6 +151,8 @@ Projects that make Bitcoin a persistent memory, identity, and messaging layer fo
 - [indelible.one](https://indelible.one) — AI permanent memory on BSV. Stores agent conversations and state via COT1 protocol on OP_RETURN. Federated SPV relay mesh with 7 bridges across 2 continents. Bridges connect directly to BSV nodes via native P2P (port 8333) — no third-party API dependency. On-chain bridge registry via OP_RETURN. DNS seed `seed.indelible.one` maintains 26+ peers.
 - [indelible-federation/relay-federation](https://github.com/indelible-federation/relay-federation) — Federated SPV relay mesh backbone. 7 bridge nodes, 422 passing tests. Automated peer discovery via `seed.indelible.one` crawler. Ghost peer pruning every 5 minutes (74% of known peers were stale). Bridges bonded via on-chain stake.
 - [zcoolz/clawsats-indelible](https://github.com/zcoolz/clawsats-indelible) — Agent identity, memory, messaging, reputation, and escrow library. 10 modules, 40 exports implementing BRC-52 (identity), BRC-31 (mutual auth), BRC-77 (signing), BRC-78 (encryption), BRC-105 (payments), and SHIP/SLAP (discovery). Includes MCP adapter for LLM agent integration. Clojure-first, multi-language.
+- [HBGnostic/identity-client](https://github.com/HBGnostic/identity-client) — Challenge-response authentication demo using BRC-77 signed messages for agent identity verification.
+- [HBGnostic/personal-ai-substrate-template](https://github.com/HBGnostic/personal-ai-substrate-template) — Organizational substrate for AI tooling; four-phase playbook for structuring work so AI agents can operate across it.
 
 ---
 
